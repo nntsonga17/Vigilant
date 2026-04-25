@@ -1,0 +1,53 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0F9113EE-888A-26D2-68B0-4A7D0A2A8745}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vigilant.Api", "backend\src\Vigilant.Api\Vigilant.Api.csproj", "{A2D18E55-9916-BCFB-9966-B314D8214AC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vigilant.Application", "backend\src\Vigilant.Application\Vigilant.Application.csproj", "{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vigilant.Domain", "backend\src\Vigilant.Domain\Vigilant.Domain.csproj", "{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vigilant.Infrastructure", "backend\src\Vigilant.Infrastructure\Vigilant.Infrastructure.csproj", "{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2D18E55-9916-BCFB-9966-B314D8214AC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D18E55-9916-BCFB-9966-B314D8214AC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D18E55-9916-BCFB-9966-B314D8214AC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D18E55-9916-BCFB-9966-B314D8214AC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0F9113EE-888A-26D2-68B0-4A7D0A2A8745} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+		{A2D18E55-9916-BCFB-9966-B314D8214AC5} = {0F9113EE-888A-26D2-68B0-4A7D0A2A8745}
+		{D8E3B5A0-FFEA-C5FC-2C6F-DED2CFA8ABA5} = {0F9113EE-888A-26D2-68B0-4A7D0A2A8745}
+		{4B2F881D-9730-3690-7A7D-EE9A1E4BAFA0} = {0F9113EE-888A-26D2-68B0-4A7D0A2A8745}
+		{B0F7CAF0-CE50-5108-C5F5-CE7C50DF6732} = {0F9113EE-888A-26D2-68B0-4A7D0A2A8745}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37B9A10B-1D79-4853-AE90-FCF43658C056}
+	EndGlobalSection
+EndGlobal
